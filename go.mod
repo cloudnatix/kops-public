@@ -50,7 +50,7 @@ require (
 	github.com/blang/semver/v4 v4.0.0
 	github.com/denverdino/aliyungo v0.0.0-20210318042315-546d0768f5c7
 	github.com/digitalocean/godo v1.59.0
-	github.com/docker/docker v20.10.5+incompatible
+	github.com/docker/docker v20.10.24+incompatible
 	github.com/go-ini/ini v1.62.0
 	github.com/go-logr/logr v0.4.0
 	github.com/gogo/protobuf v1.3.2
